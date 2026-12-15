@@ -48,3 +48,5 @@
         │
         ▼
 [SkiaSharp ColorMatrix Rendering] ──▶ UI 캔버스 실시간 출력 (Auto / White Pivot)
+
+[.NET-MAUI-repot](https://github.com/choi-jgasdfas/dotnet_maui_antiglare_rendering/blob/main/dotnet_maui_antiglare_rendering_report.pdf)

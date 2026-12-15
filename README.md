@@ -27,6 +27,8 @@
 3. **퍼지 규칙 시험 모드 (Gallery Fuzzy Test Mode)**
    * 정지 영상 대상 퍼지 규칙 출력값(R1, R2, R3) 변경에 따른 보정 강도 및 화질 변화 비교 실험 지원
 
+     
+[.NET-MAUI-repot]([url](https://drive.google.com/file/d/18Pv8bfBKCPec6AycJxzlyXBFIXI2QYZe/view?usp=sharing))
 ---
 
 ## 시스템 아키텍처 (System Architecture)
@@ -49,4 +51,4 @@
         ▼
 [SkiaSharp ColorMatrix Rendering] ──▶ UI 캔버스 실시간 출력 (Auto / White Pivot)
 
-[.NET-MAUI-repot](https://github.com/choi-jgasdfas/dotnet_maui_antiglare_rendering/blob/main/dotnet_maui_antiglare_rendering_report.pdf)
+

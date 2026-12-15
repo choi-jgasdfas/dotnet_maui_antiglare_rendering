@@ -26,8 +26,6 @@
    * 보정 강도 1.0 미만 시 **White Pivot 알고리즘**을 적용하여 흰색 문서 배경은 유지하면서 빛 반사(Glare) 억제 및 텍스트 윤곽 대비 강화
 3. **퍼지 규칙 시험 모드 (Gallery Fuzzy Test Mode)**
    * 정지 영상 대상 퍼지 규칙 출력값(R1, R2, R3) 변경에 따른 보정 강도 및 화질 변화 비교 실험 지원
-
-     [.NET-MAUI-repot](https://drive.google.com/file/d/18Pv8bfBKCPec6AycJxzlyXBFIXI2QYZe/view?usp=sharing)
 ---
 
 ## 시스템 아키텍처 (System Architecture)
@@ -50,4 +48,9 @@
         ▼
 [SkiaSharp ColorMatrix Rendering] ──▶ UI 캔버스 실시간 출력 (Auto / White Pivot)
 
+---
+
+## 프로젝트 보고서
+
+  [.NET-MAUI 보고서](https://drive.google.com/file/d/18Pv8bfBKCPec6AycJxzlyXBFIXI2QYZe/view?usp=drive_link)
 
